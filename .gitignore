@@ -1,0 +1,31 @@
+# Datasets (large binaries -- do not commit)
+data/*.zip
+*.zip
+
+# Trained model weights (large binaries -- do not commit)
+checkpoints/*.pt
+checkpoints/*.pth
+
+# Runtime-generated artifacts (regenerable via bulk_enroll.py / calibrate)
+enrolled_cows.json
+threshold.json
+
+# Extracted temp images
+temp/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
